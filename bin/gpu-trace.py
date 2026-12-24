@@ -335,7 +335,7 @@ class GpuTrace:
             return
 
         Log.info("Initializing GPU trace, please wait...")
-        self.TraceCmd("start", "-b", "8000", "-D", "-i", self.traceEventArgs)
+        self.TraceCmd("start", "-b", "8000", "-d", "-i", self.traceEventArgs)
         Log.info("GPU Trace started")
 
     def StopCapture(self, *, quiet=False):
